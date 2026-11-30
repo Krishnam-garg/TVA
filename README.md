@@ -1,4 +1,4 @@
-# ⏳ TVA Hackathon Registration System
+# TVA Hackathon Registration System
 
 ![UI Theme](https://img.shields.io/badge/UI_Theme-Brutalist_Retro--Analog-FF5A00?style=for-the-badge)
 ![Animation](https://img.shields.io/badge/Animation-GSAP_ScrollTrigger-4AF626?style=for-the-badge)
@@ -8,18 +8,18 @@ A high-fidelity, Marvel-TVA-themed hackathon registration platform designed to g
 
 Designed and architected for the Geeks for Geeks (GFG) Bennett University Chapter.
 
-## 🚀 Live Demo
-
+## Live Demo
+https://krishnam-garg.github.io/TVA/
 ---
 
-## 📖 Narrative Context & Lore
+## Narrative Context & Lore
 The Temporal Loom is failing. Unresolved logic and rogue anomalies threaten to unravel the Sacred Timeline. God Loki is holding the multiversal branches together at the End of Time, but he requires elite architects to patch the vulnerabilities. 
 
 Participants must navigate the TVA interface, review the timeline of Nexus Events (the hackathon schedule), and make a critical choice: **Register as a variant to save the timeline, or face immediate pruning by the Void.**
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 *   **Cinematic Preloader & Typography:** A heavy, glitch-animated boot sequence that establishes the brutalist, retro-digital aesthetic before revealing the main interface.
 *   **The Sacred Timeline (Horizontal Scroll):** A pinned, horizontally scrolling schedule track detailing the event phases (Nexus Events). Features interactive "TemPad" modals triggered by hover/click states.
@@ -30,7 +30,7 @@ Participants must navigate the TVA interface, review the timeline of Nexus Event
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
 | :--- | :--- |
