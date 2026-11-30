@@ -9,7 +9,6 @@ A high-fidelity, Marvel-TVA-themed hackathon registration platform designed to g
 Designed and architected for the Geeks for Geeks (GFG) Bennett University Chapter.
 
 ## 🚀 Live Demo
-*[Insert Live Deployment Link Here, e.g., GitHub Pages, Vercel, Netlify]*
 
 ---
 
